@@ -1,0 +1,76 @@
+{
+  "name": "braveui",
+  "version": "1.0.0",
+  "description": "147 free, accessible React UI components for documentation sites and product interfaces. Zero runtime dependencies.",
+  "keywords": [
+    "react",
+    "components",
+    "documentation",
+    "ui-library",
+    "code-block",
+    "file-tree",
+    "accordion",
+    "accessible",
+    "accessibility",
+    "documentation-ui",
+    "docs-components",
+    "design-system",
+    "react-components",
+    "forms",
+    "navigation",
+    "feedback",
+    "dashboard",
+    "open-source"
+  ],
+  "homepage": "https://github.com/bravesyntax/braveui#readme",
+  "bugs": {
+    "url": "https://github.com/bravesyntax/braveui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bravesyntax/braveui.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-dom": ">=18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
