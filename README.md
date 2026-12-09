@@ -2,7 +2,7 @@
 
 > Free, open-source React UI library with 147 reusable components for documentation sites and product interfaces. MIT licensed, zero runtime dependencies, one rethemable CSS file.
 
-[![npm version](https://img.shields.io/npm/v/braveui?color=22c55e)](https://www.npmjs.com/package/braveui)
+[![npm version](https://img.shields.io/npm/v/%40bravesyntax%2Fbraveui?color=22c55e)](https://www.npmjs.com/package/@bravesyntax/braveui)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 BraveUI includes accessible, composable building blocks for actions, forms, feedback, data, layouts, navigation, developer documentation and content. React 18.2+ and 19 are supported.
@@ -10,7 +10,7 @@ BraveUI includes accessible, composable building blocks for actions, forms, feed
 ## Install
 
 ```bash
-npm install braveui
+npm install @bravesyntax/braveui
 ```
 
 ```tsx
@@ -20,8 +20,8 @@ import {
   Feedback, Figure, FileTree, ImageZoom, InlineCode, Kbd, Pagination, Preview,
   PropsTable, SearchDialog, Separator, Steps, Table, TableOfContents, Tabs,
   Terminal, Tooltip, VersionSwitcher,
-} from 'braveui';
-import 'braveui/styles.css';
+} from '@bravesyntax/braveui';
+import '@bravesyntax/braveui/styles.css';
 ```
 
 React 18.2+ / 19. React and React DOM are peer dependencies; there are no runtime dependencies.
@@ -66,9 +66,9 @@ Full WAI-ARIA tabs pattern: roving tabindex, arrow keys, `Home`/`End`, and a pan
 <Tabs
   label="Package managers"
   items={[
-    { id: 'npm', label: 'npm', content: <CodeBlock code="npm install braveui" language="bash" /> },
-    { id: 'pnpm', label: 'pnpm', content: <CodeBlock code="pnpm add braveui" language="bash" /> },
-    { id: 'yarn', label: 'yarn', content: <CodeBlock code="yarn add braveui" language="bash" />, disabled: true },
+    { id: 'npm', label: 'npm', content: <CodeBlock code="npm install @bravesyntax/braveui" language="bash" /> },
+    { id: 'pnpm', label: 'pnpm', content: <CodeBlock code="pnpm add @bravesyntax/braveui" language="bash" /> },
+    { id: 'yarn', label: 'yarn', content: <CodeBlock code="yarn add @bravesyntax/braveui" language="bash" />, disabled: true },
   ]}
 />
 ```
@@ -104,7 +104,7 @@ Extensions get their own colour (`ts`/`tsx`/`json`/`md`/`css`/`html`). Use `id` 
 
 ```tsx
 <Callout variant="warning" title="Peer dependency">
-  braveui expects React 18.2 or newer.
+  @bravesyntax/braveui expects React 18.2 or newer.
 </Callout>
 ```
 
@@ -117,7 +117,7 @@ Extensions get their own colour (`ts`/`tsx`/`json`/`md`/`css`/`html`). Use `id` 
   label="Setup"
   current={2}
   steps={[
-    { title: 'Install', description: <CodeBlock code="npm install braveui" language="bash" /> },
+    { title: 'Install', description: <CodeBlock code="npm install @bravesyntax/braveui" language="bash" /> },
     { title: 'Import styles', description: 'Add one line to your root layout.' },
     { title: 'Ship', description: 'That is the whole setup.' },
   ]}
@@ -152,9 +152,9 @@ The package-manager row every install page needs — one tab strip over real cod
 <CodeGroup
   label="Install commands"
   items={[
-    { id: 'npm', label: 'npm', code: 'npm i braveui', language: 'bash' },
-    { id: 'pnpm', label: 'pnpm', code: 'pnpm add braveui', language: 'bash' },
-    { id: 'yarn', label: 'yarn', code: 'yarn add braveui', language: 'bash' },
+    { id: 'npm', label: 'npm', code: 'npm i @bravesyntax/braveui', language: 'bash' },
+    { id: 'pnpm', label: 'pnpm', code: 'pnpm add @bravesyntax/braveui', language: 'bash' },
+    { id: 'yarn', label: 'yarn', code: 'yarn add @bravesyntax/braveui', language: 'bash' },
   ]}
 />
 ```
@@ -194,10 +194,10 @@ These components stay provider-agnostic: pass a small local index to `SearchDial
 ]} />
 
 <Terminal label="Install" commands={[
-  { command: 'npm install braveui', output: 'added braveui' },
+  { command: 'npm install @bravesyntax/braveui', output: 'added @bravesyntax/braveui' },
 ]} />
 
-<CopyButton text="npm install braveui" label="Copy install command" />
+<CopyButton text="npm install @bravesyntax/braveui" label="Copy install command" />
 ```
 
 ### Component catalog
@@ -271,4 +271,3 @@ Markup is asserted with `react-dom/server` — no jsdom, no browser, tests run i
 ## License
 
 [MIT](LICENSE) © [bravesyntax](https://github.com/bravesyntax)
-

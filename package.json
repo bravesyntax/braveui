@@ -1,5 +1,5 @@
 {
-  "name": "braveui",
+  "name": "@bravesyntax/braveui",
   "version": "1.0.0",
   "description": "147 free, accessible React UI components for documentation sites and product interfaces. Zero runtime dependencies.",
   "keywords": [

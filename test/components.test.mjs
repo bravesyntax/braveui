@@ -91,7 +91,7 @@ test('Steps marks the active step with aria-current', () => {
       label: 'Install steps',
       current: 2,
       steps: [
-        { title: 'Install', description: 'npm i braveui' },
+        { title: 'Install', description: 'npm i @bravesyntax/braveui' },
         { title: 'Import', description: 'import { CodeBlock }' },
         { title: 'Ship' },
       ],
@@ -110,7 +110,7 @@ test('Tabs implements the ARIA tabs pattern with roving tabindex', () => {
     h(Tabs, {
       label: 'Examples',
       items: [
-        { id: 'npm', label: 'npm', content: 'npm i braveui' },
+        { id: 'npm', label: 'npm', content: 'npm i @bravesyntax/braveui' },
         { id: 'pnpm', label: 'pnpm', content: 'pnpm add braveui' },
         { id: 'yarn', label: 'yarn', content: 'yarn add braveui', disabled: true },
       ],
@@ -363,7 +363,7 @@ test('CodeGroup wraps CodeBlocks in a labelled tab strip', () => {
     h(CodeGroup, {
       label: 'Install commands',
       items: [
-        { id: 'npm', label: 'npm', code: 'npm i braveui', language: 'bash' },
+        { id: 'npm', label: 'npm', code: 'npm i @bravesyntax/braveui', language: 'bash' },
         { id: 'pnpm', label: 'pnpm', code: 'pnpm add braveui', language: 'bash' },
       ],
     }),
@@ -371,7 +371,7 @@ test('CodeGroup wraps CodeBlocks in a labelled tab strip', () => {
 
   assert.match(html, /braveui-codegroup/);
   assert.match(html, /role="tablist"/);
-  assert.equal(html.split('npm i braveui').length - 1, 1, 'only the active panel renders');
+  assert.equal(html.split('npm i @bravesyntax/braveui').length - 1, 1, 'only the active panel renders');
   assert.match(html, /aria-label="Install commands"/);
 });
 
@@ -385,8 +385,8 @@ test('AnchorHeading renders the heading id and a labelled permalink', () => {
 });
 
 test('InlineCode and Figure render semantic markup', () => {
-  const code = render(h(InlineCode, { children: 'npm i braveui' }));
-  assert.match(code, /<code class="braveui-inline-code">npm i braveui<\/code>/);
+  const code = render(h(InlineCode, { children: 'npm i @bravesyntax/braveui' }));
+  assert.match(code, /<code class="braveui-inline-code">npm i @bravesyntax\/braveui<\/code>/);
 
   const figure = render(
     h(Figure, { src: '/shot.png', alt: 'A screenshot', caption: 'The result' }),
