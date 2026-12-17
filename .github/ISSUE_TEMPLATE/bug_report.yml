@@ -1,0 +1,28 @@
+name: 🐛 Bug report
+description: Something isn't working as expected
+labels: ["bug"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      placeholder: e.g. marquee, dock, @bravesyntax/ui Tabs
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: A minimal code snippet, StackBlitz or repository link.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Browser, OS, React / Next.js / Tailwind versions

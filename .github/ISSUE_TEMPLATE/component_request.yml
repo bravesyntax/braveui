@@ -1,0 +1,23 @@
+name: ✨ Component request
+description: Suggest a new component or a feature for an existing one
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Component name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What should it do?
+      description: Describe the behaviour, use cases and any props you have in mind.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to build this component myself
